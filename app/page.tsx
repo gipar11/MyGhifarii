@@ -15,10 +15,10 @@ export default function Home() {
   const [lang, setLang] = useState<"ID" | "EN">("ID");
 
   return (
-    <main>
+    <main className="relative">
       <Preloader />
       <Navbar lang={lang} setLang={setLang} />
-      
+
       <div className="flex flex-col">
         <Hero lang={lang} />
         <About lang={lang} />
@@ -28,7 +28,7 @@ export default function Home() {
         <Achievements />
         <Contact lang={lang} />
       </div>
-      
+
       <Footer lang={lang} />
     </main>
   );
